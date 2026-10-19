@@ -1,0 +1,75 @@
+TrustCore Repo Galaxy Free Limited License — 1.0
+Copyright (c) 2026 TrustCore AI Systems Oy
+
+Effective 20 October 2026. Approved by the Licensor for this Free release.
+This is not an OSI-approved open-source license. The following is the
+license for the Free Limited-specific software and package, subject to the
+separate rights and notices in THIRD_PARTY_NOTICES.md.
+
+1. Scope and permission
+TrustCore AI Systems Oy (the Licensor) grants a non-exclusive, no-fee right to
+install and run the official, unmodified Free Limited edition on devices you
+own or are authorized to use, for personal, educational and internal business
+purposes. Ordinary operation, local settings, your graph data and necessary
+backup copies are permitted. Free has no subscription fee or automatic expiry.
+This grant does not include Pro, private analysis engines or hosted services.
+
+2. Free editing boundary
+The Free edition supports editing one map at a time containing up to eight
+repository records. Hidden or filtered records also count. You may save
+multiple independent maps. Larger supported maps may be opened for viewing
+and exported without editing; the program does not silently remove records.
+Separate input-size limits protect the reader and do not grant editing rights.
+Nothing in these terms restricts your right to create, edit or transfer your own
+data with other tools. Technical client-side limits are not unbreakable DRM.
+
+3. Distribution and changes to the software
+You may share the official download link, and redistribute the complete,
+unmodified Free package without charging a fee, retaining this license and
+all applicable notices. This permission does not authorize removing Free
+edition restrictions, distributing modified versions of Free-specific code,
+selling the program, claiming it as your own work, or using TrustCore branding
+to imply endorsement of another product. Contact the Licensor for additional
+permissions. These restrictions do not override separate licenses or mandatory
+statutory rights. Merely receiving a readable JavaScript file is not a separate
+grant to proprietary additions beyond the permissions stated here.
+
+4. Your data and privacy
+Your project names, colors, positions, relationships and exported maps remain
+yours; this license does not claim ownership of them. The Free edition does not
+require account registration or upload your graph to a server. Layout and graph
+edits may be saved in your browser; browser storage can be cleared or disabled.
+Use JSON export for backups. External repository links open only when selected.
+
+5. Optional contributions and Pro
+A voluntary coffee contribution, if offered through an approved payment link,
+is not required for Free use, does not start a subscription and does not grant
+Pro rights. Pro is a separate product under separate terms. This Free edition
+contains no Pro checkout or Pro activation and must not be sold as Pro.
+
+6. Preserved rights and mandatory law
+Previously granted licenses, including MIT rights in copies or components
+lawfully received under those terms, are not revoked by this document. Applicable
+third-party notices and licenses prevail for their respective components.
+Nothing here prohibits rights that cannot lawfully be excluded, including
+necessary backups, lawful observation/study/testing and decompilation for
+interoperability when statutory conditions apply. Mandatory consumer rights
+and other non-excludable legal protections remain unaffected.
+
+7. Availability, warranty and liability
+The Free program is provided without a contractual promise of a particular
+result, continuous support or compatibility with every system. To the extent
+permitted by applicable law it is provided as available, without additional
+warranties. No exclusion or limitation here applies where the law prohibits it.
+Keep independent backups before relying on any software for important work.
+Nothing here excludes liability for fraud, intentional misconduct or other
+liability that cannot legally be excluded.
+
+8. Ending use and changes
+You may stop using the program at any time. No payment follows from stopping
+Free use. This document does not authorize deletion or remote locking of your
+data. Future editions may carry different terms; they do not retroactively
+replace rights in copies already lawfully supplied under earlier terms.
+
+Licensor: TrustCore AI Systems Oy, Finnish Business ID 3618251-2
+Contact: kari.hyotyla@trustcore.fi
