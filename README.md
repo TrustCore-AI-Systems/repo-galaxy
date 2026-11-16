@@ -72,7 +72,7 @@ No payment widget, tracking image or remote script is embedded in the applicatio
 
 ## Pro is a separate product
 
-The planned Pro price is **€29/month**. The goal is to combine this visual workspace with
+The goal for Pro is to combine this visual workspace with
 DiskFinder, Evidence Map and Pathfinder capabilities for discovering and understanding
 real projects. **Pro is not yet available for purchase here.** Its integrations, customer
 package, activation, billing terms and tax presentation are separate work.
