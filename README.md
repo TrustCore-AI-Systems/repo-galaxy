@@ -11,9 +11,13 @@ repositories and 7 declared relationships**, not a scan of your computer.
 
 [Download Free Limited (ZIP)](https://github.com/TrustCore-AI-Systems/repo-galaxy/releases/download/v0.6.1-free.1/Repo_Galaxy_Free_Limited_v0.6.1-free.1.zip) · [Repository copy](downloads/Repo_Galaxy_Free_Limited_v0.6.1-free.1.zip) · [Read the usage terms](LICENSE)
 
-<a href="https://buymeacoffee.com/fastlanedev"><img src="assets/buy-me-a-coffee.png" width="312" alt="Buy me a coffee — support independent development"></a>
+### ☕ Get the Pro Special Edition
 
-*Any contribution is appreciated. Free Limited stays free.*
+**Buy me a coffee — you choose the amount.** I’ll send you the full Repo Galaxy Pro Special Edition by email after confirming your contribution. Make sure I have your delivery email (share it privately, never in a public comment). No subscription required. The payment service’s minimum applies.
+
+<a href="https://buymeacoffee.com/fastlanedev"><img src="assets/buy-me-a-coffee.png" width="312" alt="Buy me a coffee and get the Pro Special Edition by email"></a>
+
+*Free Limited stays free, exactly as before.*
 
 ![Repo Galaxy Free Limited: eight fictional repositories and movable panels](assets/preview.png)
 
@@ -61,12 +65,11 @@ There is no separate paid connection quota or individual-file entitlement in thi
 Relationships are supplied by you. Repo Galaxy Free does not scan disks or GitHub,
 verify runtime dependencies, execute repositories or change files on your disk.
 
-## Pro is a separate product
+## Pro Special Edition — delivered by email
 
-The goal for Pro is to combine this visual workspace with
-DiskFinder, Evidence Map and Pathfinder capabilities for discovering and understanding
-real projects. **Pro is not yet available for purchase here.** Its integrations, customer
-package, activation, billing terms and tax presentation are separate work.
+The Pro Special Edition is a separate download, delivered manually by email after your contribution is confirmed. Your contribution does not change the Free Limited license or unlock anything inside the Free application. The separately delivered edition has its own applicable terms.
+
+The longer-term Pro roadmap aims to combine this visual workspace with DiskFinder, Evidence Map and Pathfinder capabilities. This roadmap is not a promise that every integration is included in the Special Edition.
 
 No Pro engine, hidden full version, payment secret or license-signing private key is
 included in Free. Client-side restrictions are not advertised as unbreakable DRM.
