@@ -9,8 +9,11 @@ repositories and 7 declared relationships**, not a scan of your computer.
 
 **Version:** `v0.6.1-free.1` · **First Free release:** 20 October 2026.
 
-[Download Free Limited (ZIP)](https://github.com/TrustCore-AI-Systems/repo-galaxy/releases/download/v0.6.1-free.1/Repo_Galaxy_Free_Limited_v0.6.1-free.1.zip) · [Repository copy](downloads/Repo_Galaxy_Free_Limited_v0.6.1-free.1.zip) · [Read the usage terms](LICENSE) ·
-[☕ Buy me a coffee](https://buymeacoffee.com/fastlanedev)
+[Download Free Limited (ZIP)](https://github.com/TrustCore-AI-Systems/repo-galaxy/releases/download/v0.6.1-free.1/Repo_Galaxy_Free_Limited_v0.6.1-free.1.zip) · [Repository copy](downloads/Repo_Galaxy_Free_Limited_v0.6.1-free.1.zip) · [Read the usage terms](LICENSE)
+
+<a href="https://buymeacoffee.com/fastlanedev"><img src="assets/buy-me-a-coffee.png" width="312" alt="Buy me a coffee — support independent development"></a>
+
+*Any contribution is appreciated. Free Limited stays free.*
 
 ![Repo Galaxy Free Limited: eight fictional repositories and movable panels](assets/preview.png)
 
@@ -57,18 +60,6 @@ There is no separate paid connection quota or individual-file entitlement in thi
 
 Relationships are supplied by you. Repo Galaxy Free does not scan disks or GitHub,
 verify runtime dependencies, execute repositories or change files on your disk.
-
-## Optional coffee, not a paywall
-
-Enjoying Repo Galaxy? [**☕ Buy me a coffee**](https://buymeacoffee.com/fastlanedev).
-
-Supporting Gary's development is completely **optional**. It does not unlock Pro and
-is never required to keep using Free. The link opens an external Buy Me a Coffee page;
-review its amount and one-time/monthly choice before paying. Opening it does not itself
-start a payment or a Pro subscription. Payment processing and account/payout settings
-belong to that provider; they have not been transaction-tested as part of this release.
-
-No payment widget, tracking image or remote script is embedded in the application.
 
 ## Pro is a separate product
 
